@@ -1,15 +1,4 @@
-import PricingColumn from "./PricingColumn";
-
-import { tiers } from "@/data/pricing";
-
-const Pricing: React.FC = () => {
-    return (
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-            {tiers.map((tier, index) => (
-                <PricingColumn key={tier.name} tier={tier} highlight={index === 1} />
-            ))}
-        </div>
-    )
-}
-
-export default Pricing
+// Pricing component intentionally disabled for this rebrand.
+// File retained as a small stub to avoid accidental import breakage.
+const Pricing = () => null;
+export default Pricing;

@@ -2,15 +2,20 @@ import { IMenuItem } from "@/types";
 
 export const menuItems: IMenuItem[] = [
     {
-        text: "Features",
-        url: "#features"
+        text: "Home",
+        url: "/"
     },
     {
-        text: "Pricing",
-        url: "#pricing"
+        text: "About",
+        url: "/about"
     },
     {
-        text: "Testimonials",
-        url: "#testimonials"
-    }
+        text: "Contact",
+        url: "/contact"
+    },
+    {
+        text: "Privacy",
+        url: "/privacy"
+    },
+    // removed Features and Testimonials per request
 ];

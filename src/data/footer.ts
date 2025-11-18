@@ -7,23 +7,31 @@ export const footerDetails: {
     telephone: string;
     socials: ISocials;
 } = {
-    subheading: "Empowering businesses with cutting-edge financial technology solutions.",
+    subheading: "Product design and mobile development agency delivering polished apps and digital products.",
     quickLinks: [
         {
             text: "Features",
             url: "#features"
         },
         {
-            text: "Pricing",
-            url: "#pricing"
+            text: "About",
+            url: "/about"
+        },
+        {
+            text: "Contact",
+            url: "/contact"
+        },
+        {
+            text: "Privacy",
+            url: "/privacy"
         },
         {
             text: "Testimonials",
             url: "#testimonials"
         }
     ],
-    email: 'address@yoursite.com',
-    telephone: '+1 (123) 456-7890',
+    email: 'info@normadapps.example',
+    telephone: '',
     socials: {
         // github: 'https://github.com',
         // x: 'https://twitter.com/x',

@@ -1,5 +1,6 @@
 export const heroDetails = {
-    heading: 'Smart, Secure, Simple Financial Management',
-    subheading: 'From effortless budgeting to real-time investment insights, Finwise puts you in control of your money like never before',
-    centerImageSrc: '/images/hero-mockup.webp',
+    heading: 'Normad Apps — Design & build mobile products',
+    subheading: 'We design, build, and ship mobile applications and digital products for startups and enterprises.',
+    // no center image by default for agency layout
+    centerImageSrc: '',
 }

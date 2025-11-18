@@ -1,6 +1,6 @@
 import Hero from "@/components/Hero";
 import Testimonials from "@/components/Testimonials";
-import Pricing from "@/components/Pricing/Pricing";
+import AppsCarousel from "@/components/AppsCarousel";
 import FAQ from "@/components/FAQ";
 import Logos from "@/components/Logos";
 import Benefits from "@/components/Benefits/Benefits";
@@ -17,13 +17,7 @@ const HomePage: React.FC = () => {
       <Container>
         <Benefits />
 
-        <Section
-          id="pricing"
-          title="Pricing"
-          description="Simple, transparent pricing. No surprises."
-        >
-          <Pricing />
-        </Section>
+
 
         <Section
           id="testimonials"
@@ -32,6 +26,8 @@ const HomePage: React.FC = () => {
         >
           <Testimonials />
         </Section>
+
+        <AppsCarousel />
 
         <FAQ />
 

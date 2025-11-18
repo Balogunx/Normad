@@ -3,12 +3,14 @@ import clsx from 'clsx'
 
 import { ctaDetails } from '@/data/cta'
 
-const PlayStoreButton = ({ dark }: { dark?: boolean }) => {
+const PlayStoreButton = () => {
     return (
         <a href={ctaDetails.googlePlayUrl}>
             <button
                 type="button"
-                className={clsx("flex items-center justify-center min-w-[205px] mt-3 px-6 h-14 rounded-full w-full sm:w-fit", { "text-white bg-foreground": dark, "text-foreground bg-white": !dark })}
+                className={clsx(
+                    "flex items-center justify-center px-6 h-12 sm:h-14 rounded-full w-full sm:w-fit min-w-0 sm:min-w-[205px] mt-3 transition-colors duration-200 focus:outline-none focus:ring-2 bg-primary text-background",
+                )}
             >
                 <div className="mr-3">
                     <svg viewBox="30 336.7 120.9 129.2" width="30">

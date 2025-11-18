@@ -4,69 +4,69 @@ import { IBenefit } from "@/types"
 
 export const benefits: IBenefit[] = [
     {
-        title: "Smart Budgeting",
-        description: "Take the guesswork out of managing your money. Our AI-powered budgeting tool adapts to your lifestyle and helps you stay on track.",
+        title: "Product Strategy",
+        description: "We help define product vision and prioritize features so your mobile product solves real user needs.",
         bullets: [
             {
-                title: "Intelligent Categorization",
-                description: "Automatically sorts your transactions for crystal-clear insights.",
+                title: "Discovery Workshops",
+                description: "Rapid alignment sessions to map user journeys and success metrics.",
                 icon: <FiBarChart2 size={26} />
             },
             {
-                title: "Customizable Goals",
-                description: "Set and track financial objectives that matter to you.",
+                title: "Roadmap & KPIs",
+                description: "Clear milestones and measurable goals to reduce time-to-market.",
                 icon: <FiTarget size={26} />
             },
             {
-                title: "Predictive Analysis",
-                description: "Get ahead of your finances with spending forecasts and alerts.",
+                title: "User Research",
+                description: "Validate ideas with interviews and prototype testing.",
                 icon: <FiTrendingUp size={26} />
-            }
-        ],
-        imageSrc: "/images/mockup-1.webp"
-    },
-    {
-        title: "Seamless Investing",
-        description: "Start building wealth today, no financial degree required. Finwise makes investing accessible and straightforward.",
-        bullets: [
-            {
-                title: "Micro-Investing",
-                description: "Begin with as little as $1 and watch your money grow.",
-                icon: <FiDollarSign size={26} />
-            },
-            {
-                title: "Expert Portfolios",
-                description: "Choose from investment strategies tailored to your risk tolerance.",
-                icon: <FiBriefcase size={26} />
-            },
-            {
-                title: "Real-Time Performance",
-                description: "Track your investments with easy-to-understand metrics and visuals.",
-                icon: <FiPieChart size={26} />
             }
         ],
         imageSrc: "/images/mockup-2.webp"
     },
     {
-        title: "Bank-Grade Security",
-        description: "Your financial data deserves the best protection. Rest easy knowing Finwise employs cutting-edge security measures.",
+        title: "Design & UX",
+        description: "Polished interfaces that feel native and reduce friction for your users.",
         bullets: [
             {
-                title: "Military-Grade Encryption",
-                description: "Your information is safeguarded with the highest level of encryption.",
+                title: "Mobile-first UI",
+                description: "Designs optimized for thumb reach, clarity, and accessibility.",
+                icon: <FiPieChart size={26} />
+            },
+            {
+                title: "Prototyping",
+                description: "Clickable prototypes for rapid validation and stakeholder buy-in.",
+                icon: <FiBriefcase size={26} />
+            },
+            {
+                title: "Design Systems",
+                description: "Reusable components to speed up development and maintain consistency.",
+                icon: <FiUser size={26} />
+            }
+        ],
+        imageSrc: "/images/hero-mockup.webp"
+    },
+    {
+        title: "Engineering & Launch",
+        description: "Robust, testable code and smooth app store submissions to get your product into users' hands.",
+        bullets: [
+            {
+                title: "Native & Cross-platform",
+                description: "We pick the right technology stack for your product needs.",
+                icon: <FiShield size={26} />
+            },
+            {
+                title: "Performance & QA",
+                description: "Thorough testing and optimization to ensure reliability at scale.",
                 icon: <FiLock size={26} />
             },
             {
-                title: "Biometric Authentication",
-                description: "Access your account securely with fingerprint or facial recognition.",
-                icon: <FiUser size={26} />
-            },
-            {
-                title: "Real-Time Fraud Detection",
-                description: "Our system constantly monitors for suspicious activity to keep your money safe.",
-                icon: <FiShield size={26} />
+                title: "App Store Support",
+                description: "Guidance for submission, metadata, and review responses.",
+                icon: <FiDollarSign size={26} />
             }
         ],
-        imageSrc: "/images/mockup-1.webp"
+        imageSrc: "/images/mockup-2.webp"
     },
 ]

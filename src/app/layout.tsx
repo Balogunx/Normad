@@ -12,6 +12,7 @@ const manrope = Manrope({ subsets: ['latin'] });
 const sourceSans = Source_Sans_3({ subsets: ['latin'] });
 
 export const metadata: Metadata = {
+  metadataBase: new URL(siteDetails.siteUrl),
   title: siteDetails.metadata.title,
   description: siteDetails.metadata.description,
   openGraph: {
@@ -21,7 +22,8 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/og-image.jpg',
+        // use an existing hero image from public/images for social cards
+        url: `${siteDetails.siteUrl}images/hero-mockup.webp`,
         width: 1200,
         height: 675,
         alt: siteDetails.siteName,
@@ -32,7 +34,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: siteDetails.metadata.title,
     description: siteDetails.metadata.description,
-    images: ['/images/twitter-image.jpg'],
+    images: [`${siteDetails.siteUrl}images/hero-mockup.webp`],
   },
 };
 
@@ -48,6 +50,8 @@ export default function RootLayout({
       >
         {siteDetails.googleAnalyticsId && <GoogleAnalytics gaId={siteDetails.googleAnalyticsId} />}
         <Header />
+        {/* global spacer so the fixed header doesn't overlap page content */}
+        <div className="h-28 md:h-32 lg:h-40" aria-hidden="true" />
         <main>
           {children}
         </main>

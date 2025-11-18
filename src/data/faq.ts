@@ -4,22 +4,27 @@ import { siteDetails } from "./siteDetails";
 export const faqs: IFAQ[] = [
     {
         question: `Is ${siteDetails.siteName} secure?`,
-        answer: 'Absolutely. We use bank-level encryption to protect your data and never store your login information. Plus, our biometric authentication adds an extra layer of security.',
+        answer:
+            'Yes. Normad Apps follow a privacy-first approach: sensitive processing happens on-device whenever possible, data in transit is encrypted (TLS), and optional sync data is stored encrypted at rest. You can opt out of analytics and crash reporting in settings.',
     },
     {
-        question: `Can I use ${siteDetails.siteName} on multiple devices?`,
-        answer: 'Absolutely! Your Finwise account syncs seamlessly across all your devices - smartphone, tablet, and computer.',
+        question: `Can I use ${siteDetails.siteName} across my devices?`,
+        answer:
+            'Yes — core functionality works fully offline. For cross-device sync, Normad offers an optional encrypted sync that keeps your data private and synced across devices you authorize.',
     },
     {
-        question: 'Can I connect all my bank accounts?',
-        answer: `Yes! ${siteDetails.siteName} supports connections with over 10,000 financial institutions worldwide. Simply log in through our secure portal to link your accounts.`
+        question: 'Does QR Box or Normad Scan upload my photos or scans?',
+        answer:
+            'No. By default, scanning and QR generation are processed locally on your device. Images or scans are not uploaded unless you explicitly choose to share them (for example, when reporting an issue or exporting a file).',
     },
     {
-        question: 'Do I need any financial expertise to use the investing features?',
-        answer: 'Not at all! Our expert-curated portfolios and educational resources make investing accessible to everyone, regardless of experience level.',
+        question: 'How do I share or export a QR code I created?',
+        answer:
+            'You can copy the QR image to the clipboard, save it as an image file, or share it via the system share sheet. Generated codes are stored locally unless you save or export them.',
     },
     {
-        question: 'What if I need help using the app?',
-        answer: 'Our dedicated support team is available 24/7 via chat or email. Plus, we offer extensive in-app tutorials and a comprehensive knowledge base to help you make the most of Finwise.'
-    }
+        question: 'Where can I get support?',
+        answer:
+            `For support, feature requests, or privacy questions contact us at support@normadapp.com or use the in-app Help Center. We aim to respond to email requests within 48 hours.`,
+    },
 ];
