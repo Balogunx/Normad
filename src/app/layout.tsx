@@ -50,7 +50,7 @@ export default function RootLayout({
       >
         {siteDetails.googleAnalyticsId && <GoogleAnalytics gaId={siteDetails.googleAnalyticsId} />}
         <Header />
-        {/* global spacer so the fixed header doesn't overlap page content */}
+        {/* global */}
         <div className="h-28 md:h-32 lg:h-40" aria-hidden="true" />
         <main>
           {children}

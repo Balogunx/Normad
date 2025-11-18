@@ -101,7 +101,7 @@ const PrivacyPage: React.FC = () => {
             <p>
               Normad is a collection of small apps that each focus on a single task. Each app follows the same privacy
               principles described in this policy. The current apps in the Normad family are listed below — click through
-              to each app's page for details about features and any app-specific data handling.
+              to each apps page for details about features and any app-specific data handling.
             </p>
             <ul>
               {apps.map((a) => (
